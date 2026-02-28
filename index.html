@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PenninePixel – The Perfect Coffee Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ───── Header ───── -->
+  <header>
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" stroke="#c8a96e" stroke-width="2.5"/>
+        <path d="M12 28 Q16 14 20 22 Q24 30 28 18" stroke="#c8a96e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">PenninePixel</span>
+    </div>
+    <nav>
+      <a href="#guide">Guide</a>
+      <a href="#methods">Brew Methods</a>
+      <a href="#ratios">Ratios</a>
+      <a href="#quiz">Finder</a>
+    </nav>
+  </header>
+
+  <!-- ───── Hero ───── -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>The Perfect<br /><span>Coffee Guide</span></h1>
+      <p>From bean to cup – everything you need to brew exceptional coffee at home.</p>
+      <a href="#guide" class="btn">Start Brewing</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="cup-wrap">
+        <div class="steam s1"></div>
+        <div class="steam s2"></div>
+        <div class="steam s3"></div>
+        <div class="cup"></div>
+        <div class="saucer"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── The Guide ───── -->
+  <section id="guide" class="section">
+    <h2>The Essentials</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="card-icon">☕</span>
+        <h3>Choose Your Beans</h3>
+        <p>Start with freshly roasted single-origin beans. Arabica offers sweetness and complexity; Robusta adds body and caffeine. Buy whole beans and grind just before brewing.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">💧</span>
+        <h3>Water Quality</h3>
+        <p>Coffee is 98% water. Use filtered water at <strong>90–96 °C</strong> (194–205 °F). Hard or chlorinated water ruins even the best beans.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">⚖️</span>
+        <h3>Grind & Weigh</h3>
+        <p>Consistency is king. Use a burr grinder and a kitchen scale. The golden ratio: <strong>1 g coffee per 15–17 ml water</strong>.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">⏱️</span>
+        <h3>Timing Matters</h3>
+        <p>Extraction time varies by method. Too fast = sour &amp; weak. Too slow = bitter &amp; harsh. Adjust grind size to hit the sweet spot.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── Brew Methods ───── -->
+  <section id="methods" class="section alt">
+    <h2>Brew Methods</h2>
+    <div class="methods">
+
+      <details class="method-card">
+        <summary>
+          <span class="method-icon">🔵</span>
+          <span>Pour Over</span>
+          <span class="badge">Clarity</span>
+        </summary>
+        <div class="method-body">
+          <p>Produces a clean, bright cup that highlights origin flavours.</p>
+          <ol>
+            <li>Rinse the paper filter with hot water.</li>
+            <li>Add <strong>20 g</strong> of medium-fine ground coffee.</li>
+            <li>Bloom with <strong>40 ml</strong> water for 30 s.</li>
+            <li>Pour remaining <strong>300 ml</strong> in slow, circular motions over 2–3 min.</li>
+          </ol>
+          <p class="tip">Tip: Use a gooseneck kettle for precise pour control.</p>
+        </div>
+      </details>
+
+      <details class="method-card">
+        <summary>
+          <span class="method-icon">🟠</span>
+          <span>French Press</span>
+          <span class="badge">Body</span>
+        </summary>
+        <div class="method-body">
+          <p>Full-bodied and rich – oils pass through the metal mesh into your cup.</p>
+          <ol>
+            <li>Add <strong>30 g</strong> coarse ground coffee.</li>
+            <li>Pour <strong>500 ml</strong> water at 94 °C.</li>
+            <li>Stir, lid on, steep for <strong>4 minutes</strong>.</li>
+            <li>Press slowly. Pour immediately.</li>
+          </ol>
+          <p class="tip">Tip: Don't let it sit after pressing – it over-extracts.</p>
+        </div>
+      </details>
+
+      <details class="method-card">
+        <summary>
+          <span class="method-icon">🟢</span>
+          <span>AeroPress</span>
+          <span class="badge">Versatile</span>
+        </summary>
+        <div class="method-body">
+          <p>Fast, forgiving, and produces espresso-style concentrate or full cups.</p>
+          <ol>
+            <li>Add <strong>17 g</strong> medium-fine ground coffee.</li>
+            <li>Add <strong>250 ml</strong> water at 85–92 °C.</li>
+            <li>Stir and steep <strong>1–2 min</strong>.</li>
+            <li>Press gently over 30 s.</li>
+          </ol>
+          <p class="tip">Tip: Experiment with inverted method for longer steep times.</p>
+        </div>
+      </details>
+
+      <details class="method-card">
+        <summary>
+          <span class="method-icon">🔴</span>
+          <span>Espresso</span>
+          <span class="badge">Intensity</span>
+        </summary>
+        <div class="method-body">
+          <p>Concentrated, complex, and the base for lattes, cappuccinos, and flat whites.</p>
+          <ol>
+            <li>Dose <strong>18–20 g</strong> finely ground coffee.</li>
+            <li>Tamp evenly with ~15 kg pressure.</li>
+            <li>Extract at <strong>9 bar</strong> for <strong>25–30 s</strong>.</li>
+            <li>Target <strong>36–40 ml</strong> yield (1:2 ratio).</li>
+          </ol>
+          <p class="tip">Tip: Dial in grind size daily – humidity affects extraction.</p>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- ───── Ratios ───── -->
+  <section id="ratios" class="section">
+    <h2>Quick Ratio Reference</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Method</th>
+            <th>Coffee (g)</th>
+            <th>Water (ml)</th>
+            <th>Grind</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Pour Over</td><td>20</td><td>340</td><td>Medium-fine</td><td>3–4 min</td></tr>
+          <tr><td>French Press</td><td>30</td><td>500</td><td>Coarse</td><td>4 min</td></tr>
+          <tr><td>AeroPress</td><td>17</td><td>250</td><td>Medium-fine</td><td>1–2 min</td></tr>
+          <tr><td>Espresso</td><td>18</td><td>36</td><td>Fine</td><td>25–30 s</td></tr>
+          <tr><td>Cold Brew</td><td>100</td><td>1000</td><td>Coarse</td><td>12–24 h</td></tr>
+          <tr><td>Moka Pot</td><td>20</td><td>300</td><td>Fine-medium</td><td>5–7 min</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ───── Coffee Finder Quiz ───── -->
+  <section id="quiz" class="section alt">
+    <h2>Find Your Brew</h2>
+    <p class="sub">Answer two quick questions and we'll recommend a method.</p>
+
+    <div class="quiz-box">
+      <div class="q-group">
+        <label>What flavour do you prefer?</label>
+        <div class="options" id="flavour">
+          <button class="opt" data-val="bright">Bright &amp; fruity</button>
+          <button class="opt" data-val="bold">Bold &amp; strong</button>
+          <button class="opt" data-val="smooth">Smooth &amp; balanced</button>
+        </div>
+      </div>
+      <div class="q-group">
+        <label>How much time do you have?</label>
+        <div class="options" id="time">
+          <button class="opt" data-val="fast">Under 2 minutes</button>
+          <button class="opt" data-val="medium">3–5 minutes</button>
+          <button class="opt" data-val="slow">I'll take my time</button>
+        </div>
+      </div>
+      <button class="btn" id="recommend-btn" disabled>Get Recommendation</button>
+      <div class="result" id="result" hidden></div>
+    </div>
+  </section>
+
+  <!-- ───── Footer ───── -->
+  <footer>
+    <p>&copy; 2026 PenninePixel. Brewed with care.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
